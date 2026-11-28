@@ -95,7 +95,7 @@
   let demoLoadId = 0, demoPendingTime = null;
   function setDemoLanguage(next) {
     document.querySelectorAll('[data-demo-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.demoLang === next)));
-    const path = `assets/demo/pfd-workflow-demo-v2-${next}.mp4`;
+    const path = `assets/demo/pfd-workflow-demo-v3-${next}.mp4`;
     $('demo-download').href = path;
     if (demo.dataset.audioLang === next) return;
     const position = demoPendingTime ?? demo.currentTime, resume = !demo.paused;
@@ -107,6 +107,7 @@
       if (loadId !== demoLoadId) return;
       demo.currentTime = Math.min(demoPendingTime ?? position, demo.duration - .1);
       demoPendingTime = null;
+      updateDemoChapter();
       if (resume) demo.play().catch(() => {});
     }, {once:true});
     demo.querySelector('source').src = path;
@@ -120,17 +121,20 @@
       demoPendingTime = position;
       demo.addEventListener('loadedmetadata', () => { demo.currentTime = position; demoPendingTime = null; }, {once:true});
     }
+    updateDemoChapter(position);
     demo.play().catch(() => { demo.focus(); });
   }));
   const chapters = [...document.querySelectorAll('[data-demo-time]')];
-  demo.addEventListener('timeupdate', () => {
-    const active = chapters.findLast(b => Number(b.dataset.demoTime) <= demo.currentTime);
+  function updateDemoChapter(position = demoPendingTime ?? demo.currentTime) {
+    const active = chapters.findLast(b => Number(b.dataset.demoTime) <= position);
     chapters.forEach(b => {
       b.classList.toggle('playing-chapter', b === active);
       if (b === active) b.setAttribute('aria-current', 'step');
       else b.removeAttribute('aria-current');
     });
-  });
+  }
+  demo.addEventListener('timeupdate', () => updateDemoChapter());
+  demo.addEventListener('seeked', () => updateDemoChapter());
   let initialLang = new URLSearchParams(location.search).get('lang');
   if(!initialLang) {try {initialLang=localStorage.getItem('pfd-language');}catch (_) {}}
   setLanguage(initialLang==='zh'?'zh':'en');

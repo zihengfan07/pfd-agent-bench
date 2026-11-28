@@ -1,3 +1,25 @@
+PFD Agent workspace demonstration v3 / 70 seconds / 1080p / 24 fps
+
+Current videos: pfd-workflow-demo-v3-en.mp4 and pfd-workflow-demo-v3-zh.mp4.
+The fixed left canvas reveals original CAD symbols and routes, inspects a local
+connection and traces S-120 across PFD-104 / PFD-114. The right panel contains
+synchronized, authored action summaries and unchanged recorded r010 case scores.
+This is a saved-artifact replay, not live Agent execution or verbatim tool output.
+Reveal order, cursor motion and symbol highlights are presentation annotations.
+
+Current provenance: evidence-v3.json and A06-demo-evidence-v3.zip.
+The ZIP preserves every v2 evidence file verbatim and adds a workbench-v3 manifest.
+Subtitles: captions-v3-en.vtt / captions-v3-zh.vtt. Transcript: transcript-v3.txt.
+
+Rebuild with Python 3.12+, Pillow, PyMuPDF, FFmpeg and Windows fonts / SAPI voices:
+1. tools/build_demo_v3.py --case-dir CASE --work WORK --ffmpeg FFMPEG --stills
+2. tools/make_demo_narration.ps1 -WorkDir WORK
+3. tools/build_demo_v3.py --case-dir CASE --work WORK --ffmpeg FFMPEG
+CASE must contain the original HARD_A06 input, DXF, identifier mapping and PDFs.
+The renderer verifies five source hashes and the frozen page-reading identity.
+No new model API calls are needed. Historic videos and provenance remain below.
+
+--- Previous revision ---
 PFD workflow demonstration v2 / 75 seconds / 1080p / 24 fps
 
 pfd-workflow-demo-v2-en.mp4: English synthesized narration.
