@@ -79,7 +79,6 @@
     try {localStorage.setItem('pfd-language',lang);} catch (_) {}
     $('language').textContent=lang==='en'?'中文':'EN';$('language').setAttribute('aria-label',lang==='en'?'Switch to Chinese':'切换到英文');
     const current=sheet?.id;renderCase();chooseSheet(current||selectedCase.featured);renderResults();
-    setDemoLanguage(lang);
   }
   $('language').addEventListener('click',()=>setLanguage(lang==='en'?'zh':'en'));
   $('sheet-select').addEventListener('change',e=>chooseSheet(e.target.value));
@@ -138,4 +137,6 @@
   let initialLang = new URLSearchParams(location.search).get('lang');
   if(!initialLang) {try {initialLang=localStorage.getItem('pfd-language');}catch (_) {}}
   setLanguage(initialLang==='zh'?'zh':'en');
+  // Narration starts in English independently of the page language.
+  setDemoLanguage('en');
 })();
