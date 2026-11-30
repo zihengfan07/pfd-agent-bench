@@ -94,7 +94,7 @@
   let demoLoadId = 0, demoPendingTime = null;
   function setDemoLanguage(next) {
     document.querySelectorAll('[data-demo-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.demoLang === next)));
-    const path = `assets/demo/pfd-workflow-demo-v3-${next}.mp4`;
+    const path = `assets/demo/pfd-workflow-demo-v4-${next}.mp4`;
     $('demo-download').href = path;
     if (demo.dataset.audioLang === next) return;
     const position = demoPendingTime ?? demo.currentTime, resume = !demo.paused;

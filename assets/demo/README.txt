@@ -1,3 +1,26 @@
+PFD Agent workspace demonstration v4 / 70 seconds / 1080p / 24 fps
+
+Current videos: pfd-workflow-demo-v4-en.mp4 and pfd-workflow-demo-v4-zh.mp4.
+English narration is the default independently of webpage language.
+Manual narration switching preserves playback position.
+
+Dark three-panel workbench: native CAD on the left, formatted source and saved
+reader data in the middle, authored workflow summaries and scores on the right.
+The video follows the user's supplied reference style without copying footage.
+Short subtitles are localized to each narration language. Full VTT tracks remain.
+Original CAD geometry, the reader freeze, score values and source provenance are
+unchanged. This is an artifact replay, not live execution or verbatim Agent output.
+
+Current evidence: evidence-v4.json / A06-demo-evidence-v4.zip.
+The ZIP retains every previous evidence member byte-for-byte.
+Renderer: tools/build_demo_v4.py (standalone, source hashes checked at startup).
+Build stills first with tools/build_demo_v4.py --stills, generate local SAPI
+voice segments with tools/make_demo_narration.ps1, then run the v4 renderer
+with --case-dir CASE --work WORK --ffmpeg FFMPEG. Use --reuse-audio only when
+narration-en.wav / narration-zh.wav already exist in WORK.
+Reference video is not included in the public release.
+
+--- Previous revision ---
 PFD Agent workspace demonstration v3 / 70 seconds / 1080p / 24 fps
 
 Current videos: pfd-workflow-demo-v3-en.mp4 and pfd-workflow-demo-v3-zh.mp4.

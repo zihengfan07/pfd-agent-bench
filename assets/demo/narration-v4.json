@@ -1,0 +1,44 @@
+[
+  {
+    "start": 0,
+    "end": 7,
+    "en": "A process file is the starting point. The drawing stays on the left; Agent actions appear on the right.",
+    "zh": "从工艺文件开始。左侧是图纸，右侧同步展示 Agent 的操作。"
+  },
+  {
+    "start": 7,
+    "end": 17,
+    "en": "First, place the equipment. This replay reveals the original symbol geometry, with the drawing kept in one continuous workspace.",
+    "zh": "首先放置设备。回放逐步展开原始符号几何，图纸始终保留在同一个工作区中。"
+  },
+  {
+    "start": 17,
+    "end": 28,
+    "en": "Next, connect the ports. Routed paths appear between equipment, followed by the original drawing labels.",
+    "zh": "接下来连接端口。设备之间逐步出现管线，然后补齐原始图纸中的标注。"
+  },
+  {
+    "start": 28,
+    "end": 36,
+    "en": "Zoom in on this connection. Stream S thirty links M one oh one to S E P one oh one. The arrow shows its direction.",
+    "zh": "放大这条连接。S 三零连接这两台设备，箭头显示物流方向。"
+  },
+  {
+    "start": 36,
+    "end": 47,
+    "en": "Now follow a stream across pages. S one twenty leaves sheet one oh four and continues on sheet one fourteen. The interface captions identify both ends.",
+    "zh": "再追踪一条跨页物流。S 一二零从一零四号图纸离开，在一一四号图纸继续。两端的接口标注相互对应。"
+  },
+  {
+    "start": 47,
+    "end": 56,
+    "en": "Bench reads the delivered CAD independently. The saved page reading contains ten objects and nine connections. The candidate is frozen before task comparison.",
+    "zh": "Bench 独立读取 CAD，得到十个对象和九条连接。先冻结候选结构，再与任务比较。"
+  },
+  {
+    "start": 56,
+    "end": 70,
+    "en": "Finally, four recorded scores summarize inventory, symbols, matched topology, and local layout. The drawing and its assessment remain visible together.",
+    "zh": "最后，四项真实记录分别衡量设备、符号、匹配范围内的拓扑和局部布局。图纸与评分并排呈现，可以直接对照。"
+  }
+]
