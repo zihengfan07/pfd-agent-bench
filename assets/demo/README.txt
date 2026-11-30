@@ -1,3 +1,21 @@
+PFD Agent workspace demonstration v5 / softer neural narration
+
+Current videos: pfd-workflow-demo-v5-en.mp4 / pfd-workflow-demo-v5-zh.mp4.
+Default: English. Chinese can be selected without losing playback position.
+English: Microsoft en-US-JennyNeural, rate -4%, pitch -2 Hz.
+Chinese: Microsoft zh-CN-XiaoxiaoNeural, rate -8%, pitch -2 Hz.
+Synthesized with edge-tts 7.4.1 using publicly released narration text.
+Audio is leveled to -19 LUFS / -3 dBTP, with a gentle -2.5 dB high shelf.
+No post speed-up. Original v4 video streams are copied unchanged.
+
+Current provenance: evidence-v5.json / A06-demo-evidence-v5.zip.
+Captions/transcript: captions-v5-{en,zh}.vtt / transcript-v5.txt.
+Reproduction: install tools/requirements-demo-voice.txt, then run
+tools/replace_demo_narration.py --site-dir SITE --work WORK --ffmpeg FFMPEG
+(optional --proxy URL). SITE is the website root containing assets/demo/.
+The helper requires the preserved v4 English and Chinese videos.
+
+--- Previous revision ---
 PFD Agent workspace demonstration v4 / 70 seconds / 1080p / 24 fps
 
 Current videos: pfd-workflow-demo-v4-en.mp4 and pfd-workflow-demo-v4-zh.mp4.

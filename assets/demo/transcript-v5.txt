@@ -1,0 +1,30 @@
+PFD Agent workspace demo v5 / 70 seconds
+Saved-artifact replay; authored summaries; Microsoft neural synthetic narration.
+
+00:00:00.000 – 00:00:07.000
+Start with the process data. The drawing and Agent actions stay visible together.
+从工艺数据开始，让图纸与操作说明同步呈现。
+
+00:00:07.000 – 00:00:17.000
+First, place the equipment. The original CAD symbols appear in one continuous workspace.
+首先放置设备。原始 CAD 符号逐步出现，形成图纸的骨架。
+
+00:00:17.000 – 00:00:28.000
+Next, connect the ports. Routed paths link the equipment, followed by the original drawing labels.
+接下来连接端口。管线连接起各台设备，再补齐原始图纸中的标注。
+
+00:00:28.000 – 00:00:36.000
+Follow S thirty from the mixer to the separator. The arrow shows the flow direction.
+沿着 S 三零，从混合器走向分离器。箭头标出了物流的方向。
+
+00:00:36.000 – 00:00:47.000
+S one twenty leaves sheet one oh four and continues on sheet one fourteen. The captions identify both ends.
+S 一二零从一零四号图纸离开，在一一四号图纸继续。两端的接口标注，相互对应。
+
+00:00:47.000 – 00:00:56.000
+Bench reads ten objects and nine connections on this page. It freezes the candidate before task comparison.
+Bench 独立读取本页的十个对象和九条连接。先冻结候选结构，再与任务比较。
+
+00:00:56.000 – 00:01:10.000
+The four recorded scores describe inventory, symbols, matched topology, and local layout. The drawing and its assessment remain side by side.
+最后，四项记录分别衡量设备清单、符号、匹配范围内的拓扑和局部布局。图纸与评分并排呈现，方便直接对照。
