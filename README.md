@@ -4,8 +4,11 @@
 
 From Process Graphs to Multi-Sheet CAD: Generation and Structural Assessment of Process Flow Diagrams.
 
-Ziheng Fan · Ziyang Fan · Xiaohuai Cao · [Qibing Ren](https://renqibing.github.io/)  
+Ziheng Fan<sup>*</sup> · Ziyang Fan<sup>*</sup> · Xiaohuai Cao · [Qibing Ren](https://renqibing.github.io/)<sup>†</sup><br>
 School of Artificial Intelligence, Shanghai Jiao Tong University
+
+\* These authors contributed equally and share first authorship. † Corresponding author.<br>
+\* Ziheng Fan 与 Ziyang Fan 为共同第一作者，贡献相同。† 任麒冰为通讯作者。
 
 ## What is included
 
